@@ -1,0 +1,7 @@
+id_cliente,nombre,apellidos,email,fecha_nacimiento,bloqueado
+1,Lucía,Ejemplo Ficticia,cliente1@example.com,2000-05-14,0
+2,Marco,Prueba Inventada,cliente2@example.com,1998-02-03,0
+3,Nerea,Demo Ficticia,cliente3@example.com,2003-11-21,0
+4,Iván,Muestra Falsa,cliente4@example.com,1995-07-09,0
+5,Sara,Modelo Inventada,cliente5@example.com,2001-01-30,0
+6,Hugo,Ensayo Ficticio,cliente6@example.com,1999-09-17,0
