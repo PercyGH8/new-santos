@@ -1,6 +1,6 @@
 # NEW-Santos
 
-Web publicada: https://USUARIO.github.io/REPOSITORIO/
+Web publicada: https://percygh8.github.io/new-santos/
 
 ## Equipo
 
